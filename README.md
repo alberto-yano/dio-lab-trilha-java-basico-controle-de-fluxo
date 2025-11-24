@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:030737,60:2426aa&text=DIO%20Lab%20Trilha%20Java%20B%C3%A1sico%20Controle%20de%20Fluxo&reversal=false&section=header&textBg=false&animation=fadeIn&fontColor=f8fafc&fontSize=50">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:030737,60:2426aa&text=DIO%20Lab%20Trilha%20Java%20B%C3%A1sico-nl-Controle%20de%20Fluxo&reversal=false&section=header&textBg=false&animation=fadeIn&fontColor=f8fafc&fontSize=50">
 
 ## Autor
 
